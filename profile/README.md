@@ -40,15 +40,13 @@ Visit towns, take on dungeons and manage your inventory. The launcher can start 
 
 ## Build with us
 
-Both servers are written in Rust. Each project implements its own protocol and game rules. They share five libraries.
+Both servers are written in Rust. Each project implements its own protocol and game rules, built on three shared repositories.
 
-| Library | What it does |
+| Repository | What it does |
 | --- | --- |
-| [emu-launcher](https://github.com/RealmRevival/emu-launcher) | GPUI interface, settings, server controls and updates |
-| [emu-runtime](https://github.com/RealmRevival/emu-runtime) | Listener startup and graceful session shutdown |
-| [emu-assets](https://github.com/RealmRevival/emu-assets) | TSV parsing and schema validation |
-| [emu-testkit](https://github.com/RealmRevival/emu-testkit) | Loopback networking and headless integration tests |
-| [emu-telemetry](https://github.com/RealmRevival/emu-telemetry) | Performance measurements and CSV reports |
+| [emu-kit](https://github.com/RealmRevival/emu-kit) | Shared Rust server libraries (`emu-runtime`, `emu-assets`, `emu-testkit`, `emu-telemetry`, `emu-reporting`, `emu-gm-bridge`) |
+| [emu-launcher](https://github.com/RealmRevival/emu-launcher) | GPUI interface, settings, server controls, GM console and updates |
+| [emu-research](https://github.com/RealmRevival/emu-research) | Offline data inventories, comparisons, Ghidra scripts and evidence tracking |
 
 **Found a bug?** Open an issue in the affected project with your client build, emulator version and steps to reproduce. Remove personal information from logs. Keep game binaries, raw captures and private data out of issues and pull requests.
 
