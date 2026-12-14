@@ -48,6 +48,8 @@ Both servers are written in Rust. Each project implements its own protocol and g
 | [emu-launcher](https://github.com/RealmRevival/emu-launcher) | GPUI interface, settings, server controls, GM console and updates |
 | [emu-research](https://github.com/RealmRevival/emu-research) | Offline data inventories, comparisons, Ghidra scripts and evidence tracking |
 
+See [STANDARDS.md](https://github.com/RealmRevival/.github/blob/main/STANDARDS.md) for the shared architecture, SQLite persistence, CI, and release conventions used across Realm Revival emulators.
+
 **Found a bug?** Open an issue in the affected project with your client build, emulator version and steps to reproduce. Remove personal information from logs. Keep game binaries, raw captures and private data out of issues and pull requests.
 
 ---
