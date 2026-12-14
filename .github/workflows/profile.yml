@@ -1,0 +1,19 @@
+name: Profile links
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check public project links and release pages
+        shell: bash
+        run: |
+          grep -oE 'https://github.com/RealmRevival/[a-z0-9/-]+' profile/README.md | sort -u |
+          while read -r url; do
+            curl --fail --silent --show-error --location --retry 3 --max-time 30 --output /dev/null "$url"
+          done
