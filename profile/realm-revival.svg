@@ -1,0 +1,33 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">Realm Revival — the starlit gate</title>
+  <defs>
+    <linearGradient id="stone" x1="0" y1="0" x2=".82" y2="1">
+      <stop stop-color="#f2ffff"/><stop offset=".35" stop-color="#54f5ec"/><stop offset=".7" stop-color="#6382ff"/><stop offset="1" stop-color="#ce75ff"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b1236"/><stop offset=".5" stop-color="#3533a2"/><stop offset=".78" stop-color="#ae6af4"/><stop offset="1" stop-color="#ffcfba"/>
+    </linearGradient>
+    <linearGradient id="steps" x2="0" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".6" stop-color="#74f6ff"/><stop offset="1" stop-color="#8570ff"/>
+    </linearGradient>
+    <radialGradient id="night">
+      <stop stop-color="#252061"/><stop offset="1" stop-color="#090e24"/>
+    </radialGradient>
+    <path id="spark" d="M0 -27 6 -6 22 0 6 6 0 27 -6 6 -22 0 -6 -6Z"/>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#night)"/>
+  <path fill="url(#stone)" d="M256 36 364 107Q423 146 423 230V340L388 372V226Q388 163 340 130L256 74 172 130Q124 163 124 226V372L89 340V230Q89 146 148 107Z"/>
+  <path fill="url(#sky)" d="M140 353V224Q140 174 181 145L256 95 331 145Q372 174 372 224V353Z"/>
+  <circle cx="256" cy="275" r="73" fill="#ffead5"/>
+  <path fill="#6752c9" d="m140 258 48 32 19 -12 46 50 42 -35 17 9 60 -57V355H140Z"/>
+  <path fill="#0b112e" d="M140 283 192 317V265L184 257 204 215 224 257 216 265V298L237 287V227L226 218 256 159 286 218 275 227V287L296 298V265L288 257 308 215 328 257 320 265V317L372 283V364H140Z"/>
+  <path fill="#98fffa" d="M250 269V239L256 232 262 239V269Z"/>
+  <path fill="url(#steps)" d="M239 335V313Q239 298 256 289Q273 298 273 313V335ZM229 343H283L291 356H221ZM214 366H298L311 384H201ZM192 396H320L339 421H173ZM161 436H351L335 448H177Z"/>
+  <path fill="url(#stone)" d="m61 245 12 23v61l-12 -19zM451 245l-12 23v61l12 -19ZM126 389l67 -39 -37 63zM386 389l-67 -39 37 63z"/>
+  <g fill="#ceffff">
+    <use href="#spark" transform="translate(256 82) scale(1.24)"/>
+    <use href="#spark" transform="translate(185 189) scale(.65)"/>
+    <use href="#spark" transform="translate(317 163) scale(.44)"/>
+    <circle cx="344" cy="210" r="4"/><circle cx="220" cy="157" r="3"/>
+  </g>
+</svg>
